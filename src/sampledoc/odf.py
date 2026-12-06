@@ -6,6 +6,8 @@ from xml.sax.saxutils import escape
 
 from ._table import ACCENT, RULE, table, zipped
 
+COLUMNS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+
 NAMESPACES = " ".join(
     [
         'xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"',
@@ -86,6 +88,15 @@ def paragraph_style(
   </style:style>"""
 
 
+class Sum(int):
+    """A total the sheet computes: SUM over a range, cached as the figure it adds up to."""
+
+    def __new__(cls, value: int, cells: str):
+        total = super().__new__(cls, value)
+        total.cells = cells
+        return total
+
+
 def odf_row(cells: list, style: str | None = None) -> str:
     """One row of an ODF table, as the report and the sheet both write it.
 
@@ -95,7 +106,13 @@ def odf_row(cells: list, style: str | None = None) -> str:
     marked = f' table:style-name="{style}"' if style else ""
     out = ["    <table:table-row>"]
     for cell in cells:
-        if isinstance(cell, int):
+        if isinstance(cell, Sum):
+            out.append(
+                f'     <table:table-cell{marked} table:formula="of:=SUM([.{cell.cells}])"'
+                f' office:value-type="float" office:value="{cell}">'
+                f"<text:p>{cell}</text:p></table:table-cell>"
+            )
+        elif isinstance(cell, int):
             out.append(
                 f'     <table:table-cell{marked} office:value-type="float" office:value="{cell}">'
                 f"<text:p>{cell}</text:p></table:table-cell>"
@@ -196,9 +213,16 @@ def sheet(words: dict) -> str:
 
     head, body, foot = table(words, columns=6)
 
+    # the totals are formulas, so an edit above them moves them; the cached values
+    # are the figures they always showed
+    last = COLUMNS[len(head) - 2]
+    body = [line[:-1] + [Sum(line[-1], f"B{row}:.{last}{row}")] for row, line in enumerate(body, 2)]
+    end = len(body) + 1
+    foot = [foot[0]] + [Sum(value, f"{COLUMNS[at]}2:.{COLUMNS[at]}{end}") for at, value in enumerate(foot[1:], 1)]
+
     overview = [odf_row(head, "ceHead")] + [odf_row(line) for line in body] + [odf_row(foot, "ceTotal")]
     costs = [odf_row([words["item"], words["total"]], "ceHead")]
-    costs += [odf_row([line[0], line[-1]]) for line in body]
+    costs += [odf_row([line[0], int(line[-1])]) for line in body]
 
     tables = []
     for name, rows, columns in (

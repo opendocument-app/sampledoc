@@ -7,6 +7,11 @@ generated sample is listed, because it changes every screenshot taken of it.
 
 ## [Unreleased]
 
+### Changed
+
+- The budget's totals are formulas, so editing a figure updates them. They
+  show the same numbers as before.
+
 ## [0.1.0] - 2026-11-14
 
 First release, extracted from the `make-screenshot-documents.py` scripts of
