@@ -7,6 +7,8 @@ generated sample is listed, because it changes every screenshot taken of it.
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-06
+
 ### Changed
 
 - The budget's totals are formulas, so editing a figure updates them. They
@@ -38,5 +40,6 @@ OpenDocument.droid and OpenDocument.ios.
 - `screenshot-names.json` now always nests languages under `"languages"` (the
   Android layout). The iOS script wrote them at the top level.
 
-[Unreleased]: https://github.com/opendocument-app/sampledoc/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/opendocument-app/sampledoc/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/opendocument-app/sampledoc/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/opendocument-app/sampledoc/releases/tag/v0.1.0
