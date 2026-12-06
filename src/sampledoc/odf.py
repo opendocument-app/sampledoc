@@ -218,7 +218,9 @@ def sheet(words: dict) -> str:
     last = COLUMNS[len(head) - 2]
     body = [line[:-1] + [Sum(line[-1], f"B{row}:.{last}{row}")] for row, line in enumerate(body, 2)]
     end = len(body) + 1
-    foot = [foot[0]] + [Sum(value, f"{COLUMNS[at]}2:.{COLUMNS[at]}{end}") for at, value in enumerate(foot[1:], 1)]
+    foot = [foot[0]] + [
+        Sum(value, f"{COLUMNS[at]}2:.{COLUMNS[at]}{end}") for at, value in enumerate(foot[1:], 1)
+    ]
 
     overview = [odf_row(head, "ceHead")] + [odf_row(line) for line in body] + [odf_row(foot, "ceTotal")]
     costs = [odf_row([words["item"], words["total"]], "ceHead")]
