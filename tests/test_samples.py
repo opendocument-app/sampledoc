@@ -56,6 +56,27 @@ def test_odf_package(sample, language):
             ElementTree.fromstring(archive.read(name))
 
 
+def test_sheet_totals_are_sums_of_what_they_show():
+    """The budget's totals are formulas, cached as the figures they add up to."""
+    table = "{urn:oasis:names:tc:opendocument:xmlns:table:1.0}"
+    office = "{urn:oasis:names:tc:opendocument:xmlns:office:1.0}"
+    with zipfile.ZipFile(io.BytesIO(document("sheet", "en"))) as archive:
+        overview, costs = ElementTree.fromstring(archive.read("content.xml")).iter(f"{table}table")
+
+    grid = [
+        [(cell.get(f"{table}formula"), cell.get(f"{office}value")) for cell in row.iter(f"{table}table-cell")]
+        for row in overview.iter(f"{table}table-row")
+    ]
+    value = lambda column, row: float(grid[row - 1][column][1])  # noqa: E731
+    for row in range(2, len(grid)):
+        assert grid[row - 1][-1][0] == f"of:=SUM([.B{row}:.G{row}])"
+        assert value(7, row) == sum(value(column, row) for column in range(1, 7))
+    for column, letter in enumerate("BCDEFGH", 1):
+        assert grid[-1][column][0] == f"of:=SUM([.{letter}2:.{letter}{len(grid) - 1}])"
+        assert value(column, len(grid)) == sum(value(column, row) for row in range(2, len(grid)))
+    assert not any(cell.get(f"{table}formula") for cell in costs.iter(f"{table}table-cell"))
+
+
 @pytest.mark.parametrize("language", languages())
 @pytest.mark.parametrize("sample", ["word", "cells", "deck"])
 def test_ooxml_package(sample, language):
