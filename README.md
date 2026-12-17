@@ -8,7 +8,7 @@
 Small, localized, byte-for-byte reproducible sample office documents.
 
 `sampledoc` writes a believable folder of documents - a quarterly report, a
-budget, a contract, an invoice, a contact list - in 15 languages and 9 file
+budget, a contract, an invoice, a contact list - in 28 languages and 9 file
 formats. It has no dependencies: every file is written by hand, a few kilobytes
 each, with no images and no third-party material.
 
@@ -49,7 +49,7 @@ Requires Python 3.10 or newer.
 ## Command line
 
 ```sh
-sampledoc -o samples/                      # everything: 9 samples x 15 languages
+sampledoc -o samples/                      # everything: 9 samples x 28 languages
 sampledoc -o samples/ -l de -l fr          # only German and French
 sampledoc -o samples/ -s text -s paper     # only the .odt report and the .pdf invoice
 sampledoc -o samples/ --locales locales.json   # also map device locales to languages
@@ -93,8 +93,9 @@ skip the file.
 | `rows`   | `.csv` | a contact list                                     |
 | `notes`  | `.txt` | the report and the slides as plain text            |
 
-Languages: `en`, `cs`, `de`, `es`, `et`, `fr`, `hi`, `it`, `ja`, `pl`, `pt-BR`,
-`ru`, `sv`, `tr`, `zh`.
+Languages: `en`, `ca`, `cs`, `da`, `de`, `el`, `es`, `et`, `fi`, `fr`, `ga`,
+`hi`, `hu`, `id`, `it`, `ja`, `ko`, `nl`, `pl`, `pt-BR`, `ro`, `ru`, `sl`, `sv`,
+`tr`, `uk`, `zh` (Simplified) and `zh-Hant` (Traditional).
 
 ## Python API
 

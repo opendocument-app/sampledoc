@@ -39,7 +39,7 @@ jobs:
           uv venv /tmp/smoke
           uv pip install --python /tmp/smoke dist/*.whl
           /tmp/smoke/bin/sampledoc -o /tmp/out
-          test "$(ls /tmp/out | wc -l)" -eq 136
+          test "$(ls /tmp/out | wc -l)" -eq 253
       - uses: actions/upload-artifact@v7
         with:
           name: dist

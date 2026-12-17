@@ -1,0 +1,209 @@
+{
+  "language": "ga",
+  "report": {
+    "title": "Tuarascáil ráithe",
+    "lead": "Bhain an fhoireann amach gach sprioc den dara ráithe, agus eisíodh an leagan nua in am.",
+    "sections": [
+      [
+        "Buaicphointí",
+        [
+          "D'fhan na costais faoi bhun an bhuiséid, agus tháinig beirt chomhpháirtithe nua isteach sa tionscadal.",
+          "Shroich an leagan nua níos mó daoine ina chéad seachtain ná mar a shroich an ceann deireanach i mí.",
+          "D'fhreagair an tacaíocht naoi gceist as gach deich an lá céanna."
+        ]
+      ],
+      [
+        "Costais agus buiséad",
+        [
+          "Mhéadaigh an caiteachas ar bhogearraí leis na ceadúnais nua, agus thit an taisteal arís.",
+          "Athraíodh na crua-earraí uair amháin, agus d'fhan an tacaíocht seasmhach ar feadh na ráithe.",
+          "Bogadh dhá fhreastalaí chuig an soláthraí nua gan lá ar bith as feidhm."
+        ]
+      ],
+      [
+        "An chéad ráithe eile",
+        [
+          "Is é leagan mhí Mheán Fómhair an ceann deireanach atá beartaithe i mbliana.",
+          "Osclófar dhá phost sa tacaíocht agus ceann amháin sa dearadh.",
+          "Bogfaidh an oifig i mí na Samhna, agus tá an buiséad dó aontaithe."
+        ]
+      ],
+      [
+        "Na daoine",
+        [
+          "D'oibrigh seisear ar an leagan nua, beirt acu nua i mbliana.",
+          "Socraíodh ionadaíocht saoire in Aibreán agus sheas sí ar feadh an tsamhraidh.",
+          "Tá an oiliúint a éilíonn an ceadúnas nua déanta ag gach duine."
+        ]
+      ],
+      [
+        "Rioscaí",
+        [
+          "Is é an t-aistriú i mí na Samhna an t-aon dáta nach féidir le haon rud eile sleamhnú thairis.",
+          "Níor shínigh soláthraí amháin na téarmaí nua fós, agus táthar sa tóir air.",
+          "Ardóidh costais óstála in Eanáir mura n-athnuafar an conradh go luath."
+        ]
+      ]
+    ],
+    "closing": "Beidh an chéad chruinniú eile ag deireadh mhí Iúil.",
+    "sheets": [
+      "Forléargas",
+      "Costais"
+    ],
+    "item": "Mír",
+    "total": "Iomlán",
+    "periods": [
+      "Ean",
+      "Feabh",
+      "Márta",
+      "Aib",
+      "Beal",
+      "Meith"
+    ],
+    "rows": [
+      "Bogearraí",
+      "Taisteal",
+      "Crua-earraí",
+      "Margaíocht",
+      "Tacaíocht",
+      "Oiliúint",
+      "Ceadúnais",
+      "Óstáil",
+      "Imeachtaí",
+      "Oifig",
+      "Néal",
+      "Earcaíocht",
+      "Dlí",
+      "Árachas",
+      "Lónadóireacht",
+      "Seoladh",
+      "Fógraíocht",
+      "Comhairleoireacht",
+      "Cothabháil",
+      "Fóntais",
+      "Trealamh",
+      "Síntiúis",
+      "Teileafónaíocht",
+      "Idirlíon",
+      "Slándáil",
+      "Cúltacaí",
+      "Fearainn",
+      "Teastais",
+      "Priontáil",
+      "Stáiseanóireacht",
+      "Postas",
+      "Glantóireacht",
+      "Deisiúcháin",
+      "Troscán",
+      "Stóráil",
+      "Táillí bainc",
+      "Ballraíocht",
+      "Comhdhálacha",
+      "Aistriúchán",
+      "Dearadh"
+    ],
+    "slides": [
+      [
+        "Plean tionscadail",
+        [
+          "Spriocanna na ráithe",
+          "Buiséad agus costais",
+          "Na chéad chéimeanna eile"
+        ]
+      ],
+      [
+        "Sceideal",
+        [
+          "Eisiúint i Meitheamh",
+          "Athbhreithniú in Iúil",
+          "Pleanáil i Lúnasa"
+        ]
+      ],
+      [
+        "Foireann",
+        [
+          "Beirt chomhpháirtithe nua",
+          "Tacaíocht i dtrí theanga",
+          "Oiliúint san fhómhar"
+        ]
+      ]
+    ]
+  },
+  "contract": {
+    "title": "Comhaontú seirbhíse",
+    "lead": "Déantar an comhaontú seo idir an dá pháirtí atá ainmnithe thíos.",
+    "clauses": [
+      "Soláthraíonn an soláthraí na bogearraí a gcuirtear síos orthu san aguisín ar feadh bliana.",
+      "Tá íocaíocht dlite laistigh de thríocha lá ó gach sonrasc.",
+      "Féadfaidh ceachtar páirtí an comhaontú seo a fhoirceannadh le fógra trí mhí.",
+      "Ní bhíonn athruithe ar an gcomhaontú seo bailí ach i scríbhinn.",
+      "Coinníonn an soláthraí an tseirbhís ar fáil ar laethanta oibre.",
+      "Caitheann an dá pháirtí go rúnda leis an méid a fhoghlaimíonn siad faoina chéile.",
+      "Is é dlí na hOstaire atá i bhfeidhm, agus tá dlínse ag cúirt Vín.",
+      "Coinníonn an soláthraí cúltaca de shonraí an chustaiméara ar feadh tríocha lá.",
+      "Freagraítear iarratais tacaíochta laistigh de lá oibre amháin.",
+      "Ainmníonn an custaiméir duine amháin a fhéadfaidh athruithe a cheadú.",
+      "Seasann na praghsanna don chéad bhliain agus déantar athbhreithniú orthu gach fómhar.",
+      "Ní fhéadfaidh ceachtar páirtí an comhaontú seo a thabhairt do thríú páirtí gan toiliú.",
+      "Liostaíonn an t-aguisín na bogearraí atá clúdaithe agus an leagan óna dtosaíonn sé.",
+      "Tagann an comhaontú seo in áit gach socraithe roimhe seo idir na páirtithe."
+    ]
+  },
+  "invoice": {
+    "number": "Sonrasc 2026-014",
+    "issued": "Eisithe 12 Meitheamh 2026",
+    "due": "Dlite laistigh de 30 lá",
+    "billed_to": "Billeáilte chuig",
+    "subtotal": "Fo-iomlán",
+    "vat": "CBL 20%",
+    "amount_due": "Méid dlite",
+    "thanks": "Go raibh maith agat as do ghnó.",
+    "quantity": "Líon",
+    "unit_price": "Praghas aonaid"
+  },
+  "contacts": {
+    "headers": [
+      "Ainm",
+      "Foireann",
+      "Ríomhphost",
+      "Fón"
+    ],
+    "roles": [
+      "Dearadh",
+      "Tacaíocht",
+      "Díolachán",
+      "Innealtóireacht"
+    ]
+  },
+  "files": {
+    "text": "Tuarascáil ráithe",
+    "sheet": "Buiséad",
+    "slides": "Plean tionscadail",
+    "word": "Conradh",
+    "cells": "Figiúirí díolacháin",
+    "deck": "Lá foirne",
+    "paper": "Sonrasc",
+    "rows": "Teagmhálacha",
+    "notes": "Nótaí"
+  },
+  "fillers": {
+    "meeting": "Nótaí cruinnithe",
+    "letter": "Litir chuig an tiarna talún",
+    "travel": "Plean taistil",
+    "reading": "Liosta léitheoireachta",
+    "household": "Buiséad tí",
+    "hours": "Uaireanta",
+    "stocktake": "Comhaireamh stoic",
+    "kickoff": "Cruinniú tosaigh",
+    "course": "Sleamhnáin chúrsa",
+    "lease": "Léas",
+    "resume": "CV",
+    "application": "Iarratas",
+    "expenses": "Costais",
+    "inventory": "Fardal",
+    "review": "Athbhreithniú ráithe",
+    "ticket": "Ticéad",
+    "warranty": "Barántas",
+    "manual": "Lámhleabhar"
+  }
+}

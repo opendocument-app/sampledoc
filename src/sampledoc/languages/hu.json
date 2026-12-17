@@ -1,0 +1,209 @@
+{
+  "language": "hu",
+  "report": {
+    "title": "Negyedéves jelentés",
+    "lead": "A csapat a második negyedév minden célját elérte, és az új verzió időben megjelent.",
+    "sections": [
+      [
+        "Kiemelések",
+        [
+          "A költségek a költségvetés alatt maradtak, és két új partner csatlakozott a projekthez.",
+          "Az új verzió az első héten több emberhez jutott el, mint az előző egy hónap alatt.",
+          "Az ügyfélszolgálat tízből kilenc kérdésre még aznap válaszolt."
+        ]
+      ],
+      [
+        "Költségek és költségvetés",
+        [
+          "A szoftverre fordított kiadás az új licencekkel nőtt, az utazás viszont ismét csökkent.",
+          "A hardvert egyszer cserélték, és az ügyfélszolgálat a negyedév során végig stabil maradt.",
+          "Két szerver költözött át az új szolgáltatóhoz egyetlen nap kiesés nélkül."
+        ]
+      ],
+      [
+        "A következő negyedév",
+        [
+          "A szeptemberi verzió az idei év utolsó tervezett kiadása.",
+          "Két új állás nyílik az ügyfélszolgálaton, egy pedig a tervezésben.",
+          "Az iroda novemberben költözik, és az erre szánt költségvetésben megállapodtunk."
+        ]
+      ],
+      [
+        "Az emberek",
+        [
+          "Hatan dolgoztak az új verzión, közülük ketten idén érkeztek.",
+          "A szabadságok alatti helyettesítést áprilisban megszerveztük, és egész nyáron működött.",
+          "Mindenki elvégezte az új licenc által előírt képzést."
+        ]
+      ],
+      [
+        "Kockázatok",
+        [
+          "A novemberi költözés az az egy időpont, amelyen semmi sem csúszhat túl.",
+          "Egy beszállító még nem írta alá az új feltételeket, és sürgetjük.",
+          "A tárhely költségei januárban emelkednek, hacsak nem hosszabbítjuk meg időben a szerződést."
+        ]
+      ]
+    ],
+    "closing": "A következő megbeszélés július végén lesz.",
+    "sheets": [
+      "Áttekintés",
+      "Költségek"
+    ],
+    "item": "Tétel",
+    "total": "Összesen",
+    "periods": [
+      "jan.",
+      "febr.",
+      "márc.",
+      "ápr.",
+      "máj.",
+      "jún."
+    ],
+    "rows": [
+      "Szoftver",
+      "Utazás",
+      "Hardver",
+      "Marketing",
+      "Ügyfélszolgálat",
+      "Képzés",
+      "Licencek",
+      "Tárhely",
+      "Rendezvények",
+      "Iroda",
+      "Felhő",
+      "Toborzás",
+      "Jogi ügyek",
+      "Biztosítás",
+      "Vendéglátás",
+      "Szállítás",
+      "Hirdetés",
+      "Tanácsadás",
+      "Karbantartás",
+      "Rezsi",
+      "Eszközök",
+      "Előfizetések",
+      "Telefon",
+      "Internet",
+      "Biztonság",
+      "Mentések",
+      "Domainek",
+      "Tanúsítványok",
+      "Nyomtatás",
+      "Irodaszerek",
+      "Postaköltség",
+      "Takarítás",
+      "Javítások",
+      "Bútorok",
+      "Raktározás",
+      "Banki díjak",
+      "Tagdíjak",
+      "Konferenciák",
+      "Fordítás",
+      "Tervezés"
+    ],
+    "slides": [
+      [
+        "Projektterv",
+        [
+          "A negyedév céljai",
+          "Költségvetés és költségek",
+          "Következő lépések"
+        ]
+      ],
+      [
+        "Ütemterv",
+        [
+          "Kiadás júniusban",
+          "Értékelés júliusban",
+          "Tervezés augusztusban"
+        ]
+      ],
+      [
+        "Csapat",
+        [
+          "Két új partner",
+          "Ügyfélszolgálat három nyelven",
+          "Képzés ősszel"
+        ]
+      ]
+    ]
+  },
+  "contract": {
+    "title": "Szolgáltatási szerződés",
+    "lead": "Ez a szerződés az alább megnevezett két fél között jön létre.",
+    "clauses": [
+      "A szolgáltató egy évre biztosítja a mellékletben leírt szoftvert.",
+      "A fizetés minden számla kiállításától számított harminc napon belül esedékes.",
+      "Bármelyik fél három hónapos felmondási idővel megszüntetheti ezt a szerződést.",
+      "A szerződés módosításai csak írásban érvényesek.",
+      "A szolgáltató munkanapokon elérhetővé teszi a szolgáltatást.",
+      "Mindkét fél bizalmasan kezeli azt, amit a másikról megtud.",
+      "A szerződésre az osztrák jog az irányadó, és a bécsi bíróság illetékes.",
+      "A szolgáltató harminc napig biztonsági másolatot őriz az ügyfél adatairól.",
+      "A támogatási kérésekre egy munkanapon belül válaszolunk.",
+      "Az ügyfél kijelöl egy személyt, aki jóváhagyhatja a módosításokat.",
+      "Az árak az első évben változatlanok, és minden ősszel felülvizsgáljuk őket.",
+      "Egyik fél sem ruházhatja át ezt a szerződést harmadik félre hozzájárulás nélkül.",
+      "A melléklet felsorolja az érintett szoftvert és azt a verziót, amellyel kezdődik.",
+      "Ez a szerződés felvált minden korábbi megállapodást a felek között."
+    ]
+  },
+  "invoice": {
+    "number": "Számla 2026-014",
+    "issued": "Kiállítva: 2026. június 12.",
+    "due": "Fizetési határidő 30 nap",
+    "billed_to": "Vevő",
+    "subtotal": "Részösszeg",
+    "vat": "ÁFA 20%",
+    "amount_due": "Fizetendő",
+    "thanks": "Köszönjük a megrendelést.",
+    "quantity": "Menny.",
+    "unit_price": "Egységár"
+  },
+  "contacts": {
+    "headers": [
+      "Név",
+      "Csapat",
+      "E-mail",
+      "Telefon"
+    ],
+    "roles": [
+      "Tervezés",
+      "Ügyfélszolgálat",
+      "Értékesítés",
+      "Fejlesztés"
+    ]
+  },
+  "files": {
+    "text": "Negyedéves jelentés",
+    "sheet": "Költségvetés",
+    "slides": "Projektterv",
+    "word": "Szerződés",
+    "cells": "Értékesítési adatok",
+    "deck": "Csapatnap",
+    "paper": "Számla",
+    "rows": "Névjegyek",
+    "notes": "Jegyzetek"
+  },
+  "fillers": {
+    "meeting": "Megbeszélés jegyzetei",
+    "letter": "Levél a főbérlőnek",
+    "travel": "Úti terv",
+    "reading": "Olvasnivalók",
+    "household": "Háztartási költségvetés",
+    "hours": "Munkaórák",
+    "stocktake": "Leltározás",
+    "kickoff": "Nyitómegbeszélés",
+    "course": "Tanfolyami diák",
+    "lease": "Bérleti szerződés",
+    "resume": "Önéletrajz",
+    "application": "Jelentkezés",
+    "expenses": "Kiadások",
+    "inventory": "Leltár",
+    "review": "Negyedéves áttekintés",
+    "ticket": "Jegy",
+    "warranty": "Garancia",
+    "manual": "Kézikönyv"
+  }
+}

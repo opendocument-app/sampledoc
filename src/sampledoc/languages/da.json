@@ -1,0 +1,209 @@
+{
+  "language": "da",
+  "report": {
+    "title": "Kvartalsrapport",
+    "lead": "Holdet nåede alle mål for andet kvartal, og den nye version udkom til tiden.",
+    "sections": [
+      [
+        "Højdepunkter",
+        [
+          "Omkostningerne holdt sig under budgettet, og to nye partnere kom med i projektet.",
+          "Den nye version nåede flere mennesker i den første uge, end den forrige gjorde på en måned.",
+          "Supporten besvarede ni ud af ti spørgsmål samme dag."
+        ]
+      ],
+      [
+        "Omkostninger og budget",
+        [
+          "Udgifterne til software steg med de nye licenser, mens rejserne faldt igen.",
+          "Hardwaren blev udskiftet én gang, og supporten holdt sig stabil hele kvartalet.",
+          "To servere flyttede til den nye udbyder uden en eneste dags nedetid."
+        ]
+      ],
+      [
+        "Næste kvartal",
+        [
+          "Versionen i september er den sidste, der er planlagt i år.",
+          "Der bliver to stillinger ledige i supporten og én i design.",
+          "Kontoret flytter i november, og budgettet til det er aftalt."
+        ]
+      ],
+      [
+        "Folkene",
+        [
+          "Seks personer arbejdede på den nye version, to af dem nye i år.",
+          "Ferieafløsningen blev aftalt i april og holdt hele sommeren.",
+          "Alle har taget den uddannelse, som den nye licens kræver."
+        ]
+      ],
+      [
+        "Risici",
+        [
+          "Flytningen i november er den ene dato, som intet andet må skride forbi.",
+          "Én leverandør har ikke underskrevet de nye vilkår og bliver rykket.",
+          "Hostingomkostningerne stiger i januar, medmindre kontrakten fornyes tidligt."
+        ]
+      ]
+    ],
+    "closing": "Næste møde er i slutningen af juli.",
+    "sheets": [
+      "Oversigt",
+      "Omkostninger"
+    ],
+    "item": "Post",
+    "total": "I alt",
+    "periods": [
+      "jan.",
+      "feb.",
+      "mar.",
+      "apr.",
+      "maj",
+      "jun."
+    ],
+    "rows": [
+      "Software",
+      "Rejser",
+      "Hardware",
+      "Markedsføring",
+      "Support",
+      "Uddannelse",
+      "Licenser",
+      "Hosting",
+      "Arrangementer",
+      "Kontor",
+      "Cloud",
+      "Rekruttering",
+      "Jura",
+      "Forsikring",
+      "Forplejning",
+      "Fragt",
+      "Annoncering",
+      "Rådgivning",
+      "Vedligeholdelse",
+      "Forsyning",
+      "Udstyr",
+      "Abonnementer",
+      "Telefoni",
+      "Internet",
+      "Sikkerhed",
+      "Backup",
+      "Domæner",
+      "Certifikater",
+      "Tryksager",
+      "Kontorartikler",
+      "Porto",
+      "Rengøring",
+      "Reparationer",
+      "Møbler",
+      "Opbevaring",
+      "Bankgebyrer",
+      "Medlemskaber",
+      "Konferencer",
+      "Oversættelse",
+      "Design"
+    ],
+    "slides": [
+      [
+        "Projektplan",
+        [
+          "Mål for kvartalet",
+          "Budget og omkostninger",
+          "Næste skridt"
+        ]
+      ],
+      [
+        "Tidsplan",
+        [
+          "Udgivelse i juni",
+          "Evaluering i juli",
+          "Planlægning i august"
+        ]
+      ],
+      [
+        "Holdet",
+        [
+          "To nye partnere",
+          "Support på tre sprog",
+          "Uddannelse til efteråret"
+        ]
+      ]
+    ]
+  },
+  "contract": {
+    "title": "Serviceaftale",
+    "lead": "Denne aftale indgås mellem de to parter, der er nævnt nedenfor.",
+    "clauses": [
+      "Leverandøren leverer den software, der er beskrevet i bilaget, i ét år.",
+      "Betaling forfalder senest tredive dage efter hver faktura.",
+      "Hver af parterne kan opsige denne aftale med tre måneders varsel.",
+      "Ændringer i denne aftale er kun gyldige skriftligt.",
+      "Leverandøren holder tjenesten tilgængelig på hverdage.",
+      "Begge parter behandler det, de får at vide om hinanden, fortroligt.",
+      "Østrigsk ret finder anvendelse, og retten i Wien er værneting.",
+      "Leverandøren opbevarer en backup af kundens data i tredive dage.",
+      "Supporthenvendelser besvares inden for én arbejdsdag.",
+      "Kunden udpeger én person, der må godkende ændringer.",
+      "Priserne gælder det første år og tages op til revision hvert efterår.",
+      "Ingen af parterne må overdrage denne aftale til tredjemand uden samtykke.",
+      "Bilaget angiver den omfattede software og den version, den starter med.",
+      "Denne aftale erstatter alle tidligere aftaler mellem parterne."
+    ]
+  },
+  "invoice": {
+    "number": "Faktura 2026-014",
+    "issued": "Udstedt 12. juni 2026",
+    "due": "Betales inden 30 dage",
+    "billed_to": "Faktureres til",
+    "subtotal": "Subtotal",
+    "vat": "Moms 20 %",
+    "amount_due": "At betale",
+    "thanks": "Tak for samarbejdet.",
+    "quantity": "Antal",
+    "unit_price": "Stykpris"
+  },
+  "contacts": {
+    "headers": [
+      "Navn",
+      "Hold",
+      "E-mail",
+      "Telefon"
+    ],
+    "roles": [
+      "Design",
+      "Support",
+      "Salg",
+      "Udvikling"
+    ]
+  },
+  "files": {
+    "text": "Kvartalsrapport",
+    "sheet": "Budget",
+    "slides": "Projektplan",
+    "word": "Kontrakt",
+    "cells": "Salgstal",
+    "deck": "Teamdag",
+    "paper": "Faktura",
+    "rows": "Kontakter",
+    "notes": "Noter"
+  },
+  "fillers": {
+    "meeting": "Mødenoter",
+    "letter": "Brev til udlejeren",
+    "travel": "Rejseplan",
+    "reading": "Læseliste",
+    "household": "Husholdningsbudget",
+    "hours": "Timer",
+    "stocktake": "Lageroptælling",
+    "kickoff": "Kickoff",
+    "course": "Kursusslides",
+    "lease": "Lejekontrakt",
+    "resume": "CV",
+    "application": "Ansøgning",
+    "expenses": "Udgifter",
+    "inventory": "Inventar",
+    "review": "Kvartalsgennemgang",
+    "ticket": "Billet",
+    "warranty": "Garanti",
+    "manual": "Vejledning"
+  }
+}

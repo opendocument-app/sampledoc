@@ -1,0 +1,209 @@
+{
+  "language": "id",
+  "report": {
+    "title": "Laporan triwulan",
+    "lead": "Tim mencapai semua target triwulan kedua, dan versi baru dirilis tepat waktu.",
+    "sections": [
+      [
+        "Sorotan",
+        [
+          "Biaya tetap di bawah anggaran, dan dua mitra baru bergabung dengan proyek.",
+          "Versi baru menjangkau lebih banyak orang pada minggu pertama dibanding versi sebelumnya dalam sebulan.",
+          "Tim dukungan menjawab sembilan dari sepuluh pertanyaan pada hari yang sama."
+        ]
+      ],
+      [
+        "Biaya dan anggaran",
+        [
+          "Pengeluaran untuk perangkat lunak naik karena lisensi baru, sementara biaya perjalanan kembali turun.",
+          "Perangkat keras diganti satu kali, dan dukungan tetap stabil sepanjang triwulan.",
+          "Dua server pindah ke penyedia baru tanpa satu hari pun terhenti."
+        ]
+      ],
+      [
+        "Triwulan berikutnya",
+        [
+          "Versi bulan September adalah rilis terakhir yang direncanakan tahun ini.",
+          "Dua posisi dibuka di dukungan, dan satu di desain.",
+          "Kantor pindah pada bulan November, dan anggarannya sudah disepakati."
+        ]
+      ],
+      [
+        "Orang-orang",
+        [
+          "Enam orang mengerjakan versi baru, dua di antaranya baru bergabung tahun ini.",
+          "Pengganti selama cuti diatur pada bulan April dan berjalan lancar sepanjang musim panas.",
+          "Semua orang sudah mengikuti pelatihan yang diwajibkan lisensi baru."
+        ]
+      ],
+      [
+        "Risiko",
+        [
+          "Kepindahan pada bulan November adalah satu tanggal yang tidak boleh terlewati.",
+          "Satu pemasok belum menandatangani ketentuan baru, dan terus kami tagih.",
+          "Biaya hosting naik pada bulan Januari kecuali kontrak diperpanjang lebih awal."
+        ]
+      ]
+    ],
+    "closing": "Rapat berikutnya diadakan pada akhir Juli.",
+    "sheets": [
+      "Ringkasan",
+      "Biaya"
+    ],
+    "item": "Pos",
+    "total": "Total",
+    "periods": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "Mei",
+      "Jun"
+    ],
+    "rows": [
+      "Perangkat lunak",
+      "Perjalanan",
+      "Perangkat keras",
+      "Pemasaran",
+      "Dukungan",
+      "Pelatihan",
+      "Lisensi",
+      "Hosting",
+      "Acara",
+      "Kantor",
+      "Cloud",
+      "Rekrutmen",
+      "Hukum",
+      "Asuransi",
+      "Katering",
+      "Pengiriman",
+      "Iklan",
+      "Konsultasi",
+      "Pemeliharaan",
+      "Listrik dan air",
+      "Peralatan",
+      "Langganan",
+      "Telepon",
+      "Internet",
+      "Keamanan",
+      "Cadangan data",
+      "Domain",
+      "Sertifikat",
+      "Percetakan",
+      "Alat tulis",
+      "Ongkos kirim",
+      "Kebersihan",
+      "Perbaikan",
+      "Furnitur",
+      "Penyimpanan",
+      "Biaya bank",
+      "Keanggotaan",
+      "Konferensi",
+      "Penerjemahan",
+      "Desain"
+    ],
+    "slides": [
+      [
+        "Rencana proyek",
+        [
+          "Target triwulan ini",
+          "Anggaran dan biaya",
+          "Langkah berikutnya"
+        ]
+      ],
+      [
+        "Jadwal",
+        [
+          "Rilis pada bulan Juni",
+          "Evaluasi pada bulan Juli",
+          "Perencanaan pada bulan Agustus"
+        ]
+      ],
+      [
+        "Tim",
+        [
+          "Dua mitra baru",
+          "Dukungan dalam tiga bahasa",
+          "Pelatihan di musim gugur"
+        ]
+      ]
+    ]
+  },
+  "contract": {
+    "title": "Perjanjian layanan",
+    "lead": "Perjanjian ini dibuat antara dua pihak yang disebutkan di bawah.",
+    "clauses": [
+      "Penyedia menyediakan perangkat lunak yang dijelaskan dalam lampiran selama satu tahun.",
+      "Pembayaran jatuh tempo dalam tiga puluh hari setelah setiap faktur.",
+      "Masing-masing pihak dapat mengakhiri perjanjian ini dengan pemberitahuan tiga bulan sebelumnya.",
+      "Perubahan atas perjanjian ini hanya berlaku jika dibuat secara tertulis.",
+      "Penyedia menjaga layanan tetap tersedia pada hari kerja.",
+      "Kedua pihak menjaga kerahasiaan apa yang mereka ketahui tentang satu sama lain.",
+      "Perjanjian ini tunduk pada hukum Austria, dan pengadilan Wina berwenang.",
+      "Penyedia menyimpan cadangan data pelanggan selama tiga puluh hari.",
+      "Permintaan dukungan dijawab dalam satu hari kerja.",
+      "Pelanggan menunjuk satu orang yang berwenang menyetujui perubahan.",
+      "Harga berlaku selama tahun pertama dan ditinjau setiap musim gugur.",
+      "Tidak ada pihak yang boleh mengalihkan perjanjian ini kepada pihak ketiga tanpa persetujuan.",
+      "Lampiran mencantumkan perangkat lunak yang dicakup dan versi awalnya.",
+      "Perjanjian ini menggantikan semua kesepakatan sebelumnya antara para pihak."
+    ]
+  },
+  "invoice": {
+    "number": "Faktur 2026-014",
+    "issued": "Diterbitkan 12 Juni 2026",
+    "due": "Jatuh tempo dalam 30 hari",
+    "billed_to": "Ditagihkan kepada",
+    "subtotal": "Subtotal",
+    "vat": "PPN 20%",
+    "amount_due": "Jumlah tagihan",
+    "thanks": "Terima kasih atas kerja samanya.",
+    "quantity": "Jml",
+    "unit_price": "Harga satuan"
+  },
+  "contacts": {
+    "headers": [
+      "Nama",
+      "Tim",
+      "Email",
+      "Telepon"
+    ],
+    "roles": [
+      "Desain",
+      "Dukungan",
+      "Penjualan",
+      "Teknik"
+    ]
+  },
+  "files": {
+    "text": "Laporan triwulan",
+    "sheet": "Anggaran",
+    "slides": "Rencana proyek",
+    "word": "Kontrak",
+    "cells": "Angka penjualan",
+    "deck": "Rapat tim",
+    "paper": "Faktur",
+    "rows": "Kontak",
+    "notes": "Catatan"
+  },
+  "fillers": {
+    "meeting": "Notulen rapat",
+    "letter": "Surat untuk pemilik rumah",
+    "travel": "Rencana perjalanan",
+    "reading": "Daftar bacaan",
+    "household": "Anggaran rumah tangga",
+    "hours": "Jam kerja",
+    "stocktake": "Stok opname",
+    "kickoff": "Rapat awal",
+    "course": "Slide kuliah",
+    "lease": "Perjanjian sewa",
+    "resume": "CV",
+    "application": "Lamaran",
+    "expenses": "Pengeluaran",
+    "inventory": "Inventaris",
+    "review": "Tinjauan triwulan",
+    "ticket": "Tiket",
+    "warranty": "Garansi",
+    "manual": "Panduan"
+  }
+}

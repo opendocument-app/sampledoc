@@ -1,0 +1,209 @@
+{
+  "language": "nl",
+  "report": {
+    "title": "Kwartaalrapport",
+    "lead": "Het team heeft elk doel van het tweede kwartaal gehaald, en de nieuwe versie is op tijd verschenen.",
+    "sections": [
+      [
+        "Hoogtepunten",
+        [
+          "De kosten bleven onder het budget, en twee nieuwe partners sloten zich bij het project aan.",
+          "De nieuwe versie bereikte in de eerste week meer mensen dan de vorige in een maand.",
+          "De ondersteuning beantwoordde negen van de tien vragen op dezelfde dag."
+        ]
+      ],
+      [
+        "Kosten en budget",
+        [
+          "De uitgaven aan software stegen door de nieuwe licenties, terwijl de reiskosten weer daalden.",
+          "De hardware is één keer vervangen, en de ondersteuning bleef het hele kwartaal stabiel.",
+          "Twee servers zijn naar de nieuwe aanbieder verhuisd zonder een dag uitval."
+        ]
+      ],
+      [
+        "Volgend kwartaal",
+        [
+          "De versie in september is de laatste die dit jaar gepland staat.",
+          "Er komen twee vacatures bij de ondersteuning en één bij ontwerp.",
+          "Het kantoor verhuist in november, en het budget daarvoor is rond."
+        ]
+      ],
+      [
+        "De mensen",
+        [
+          "Zes mensen werkten aan de nieuwe versie, twee van hen zijn dit jaar begonnen.",
+          "De vervanging tijdens de vakanties werd in april geregeld en hield de hele zomer stand.",
+          "Iedereen heeft de training gevolgd die de nieuwe licentie vereist."
+        ]
+      ],
+      [
+        "Risico's",
+        [
+          "De verhuizing in november is de enige datum waar niets overheen mag schuiven.",
+          "Eén leverancier heeft de nieuwe voorwaarden nog niet getekend, en wordt aangespoord.",
+          "De hostingkosten stijgen in januari, tenzij het contract vroeg wordt verlengd."
+        ]
+      ]
+    ],
+    "closing": "De volgende vergadering is eind juli.",
+    "sheets": [
+      "Overzicht",
+      "Kosten"
+    ],
+    "item": "Post",
+    "total": "Totaal",
+    "periods": [
+      "jan",
+      "feb",
+      "mrt",
+      "apr",
+      "mei",
+      "jun"
+    ],
+    "rows": [
+      "Software",
+      "Reizen",
+      "Hardware",
+      "Marketing",
+      "Ondersteuning",
+      "Opleiding",
+      "Licenties",
+      "Hosting",
+      "Evenementen",
+      "Kantoor",
+      "Cloud",
+      "Werving",
+      "Juridisch",
+      "Verzekering",
+      "Catering",
+      "Verzending",
+      "Reclame",
+      "Advies",
+      "Onderhoud",
+      "Nutsvoorzieningen",
+      "Apparatuur",
+      "Abonnementen",
+      "Telefonie",
+      "Internet",
+      "Beveiliging",
+      "Back-ups",
+      "Domeinen",
+      "Certificaten",
+      "Drukwerk",
+      "Kantoorartikelen",
+      "Porto",
+      "Schoonmaak",
+      "Reparaties",
+      "Meubilair",
+      "Opslag",
+      "Bankkosten",
+      "Lidmaatschappen",
+      "Congressen",
+      "Vertaling",
+      "Ontwerp"
+    ],
+    "slides": [
+      [
+        "Projectplan",
+        [
+          "Doelen voor het kwartaal",
+          "Budget en kosten",
+          "Volgende stappen"
+        ]
+      ],
+      [
+        "Planning",
+        [
+          "Release in juni",
+          "Evaluatie in juli",
+          "Planning in augustus"
+        ]
+      ],
+      [
+        "Team",
+        [
+          "Twee nieuwe partners",
+          "Ondersteuning in drie talen",
+          "Training in de herfst"
+        ]
+      ]
+    ]
+  },
+  "contract": {
+    "title": "Dienstverleningsovereenkomst",
+    "lead": "Deze overeenkomst wordt gesloten tussen de twee hieronder genoemde partijen.",
+    "clauses": [
+      "De leverancier levert de in de bijlage beschreven software voor één jaar.",
+      "Betaling volgt binnen dertig dagen na elke factuur.",
+      "Elke partij kan deze overeenkomst opzeggen met een termijn van drie maanden.",
+      "Wijzigingen van deze overeenkomst zijn alleen schriftelijk geldig.",
+      "De leverancier houdt de dienst op werkdagen beschikbaar.",
+      "Beide partijen behandelen wat zij van elkaar te weten komen als vertrouwelijk.",
+      "Het Oostenrijkse recht is van toepassing, en de rechtbank in Wenen is bevoegd.",
+      "De leverancier bewaart dertig dagen lang een back-up van de gegevens van de klant.",
+      "Supportverzoeken worden binnen één werkdag beantwoord.",
+      "De klant wijst één persoon aan die wijzigingen mag goedkeuren.",
+      "De prijzen gelden voor het eerste jaar en worden elk najaar herzien.",
+      "Geen van de partijen mag deze overeenkomst zonder toestemming aan een derde overdragen.",
+      "De bijlage vermeldt de software waarop dit betrekking heeft en de versie waarmee het begint.",
+      "Deze overeenkomst vervangt alle eerdere afspraken tussen de partijen."
+    ]
+  },
+  "invoice": {
+    "number": "Factuur 2026-014",
+    "issued": "Uitgegeven op 12 juni 2026",
+    "due": "Te betalen binnen 30 dagen",
+    "billed_to": "Gefactureerd aan",
+    "subtotal": "Subtotaal",
+    "vat": "Btw 20%",
+    "amount_due": "Te betalen",
+    "thanks": "Bedankt voor uw opdracht.",
+    "quantity": "Aantal",
+    "unit_price": "Stukprijs"
+  },
+  "contacts": {
+    "headers": [
+      "Naam",
+      "Team",
+      "E-mail",
+      "Telefoon"
+    ],
+    "roles": [
+      "Ontwerp",
+      "Ondersteuning",
+      "Verkoop",
+      "Ontwikkeling"
+    ]
+  },
+  "files": {
+    "text": "Kwartaalrapport",
+    "sheet": "Budget",
+    "slides": "Projectplan",
+    "word": "Contract",
+    "cells": "Verkoopcijfers",
+    "deck": "Teamuitje",
+    "paper": "Factuur",
+    "rows": "Contacten",
+    "notes": "Notities"
+  },
+  "fillers": {
+    "meeting": "Vergadernotities",
+    "letter": "Brief aan de verhuurder",
+    "travel": "Reisplan",
+    "reading": "Leeslijst",
+    "household": "Huishoudbudget",
+    "hours": "Uren",
+    "stocktake": "Inventarisatie",
+    "kickoff": "Kick-off",
+    "course": "Cursusdia's",
+    "lease": "Huurcontract",
+    "resume": "Cv",
+    "application": "Sollicitatie",
+    "expenses": "Onkosten",
+    "inventory": "Inventaris",
+    "review": "Kwartaalevaluatie",
+    "ticket": "Kaartje",
+    "warranty": "Garantie",
+    "manual": "Handleiding"
+  }
+}

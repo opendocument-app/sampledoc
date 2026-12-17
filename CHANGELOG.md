@@ -7,6 +7,13 @@ generated sample is listed, because it changes every screenshot taken of it.
 
 ## [Unreleased]
 
+### Added
+
+- Thirteen more languages: Catalan, Danish, Greek, Finnish, Irish,
+  Hungarian, Indonesian, Korean, Dutch, Romanian, Slovenian, Ukrainian and
+  Traditional Chinese (`zh-Hant`). The samples of the other languages are
+  unchanged.
+
 ## [0.2.0] - 2026-12-06
 
 ### Changed
