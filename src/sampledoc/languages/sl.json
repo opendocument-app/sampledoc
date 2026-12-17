@@ -1,0 +1,209 @@
+{
+  "language": "sl",
+  "report": {
+    "title": "Četrtletno poročilo",
+    "lead": "Ekipa je dosegla vse cilje drugega četrtletja, nova različica pa je izšla pravočasno.",
+    "sections": [
+      [
+        "Poudarki",
+        [
+          "Stroški so ostali pod proračunom, projektu pa sta se pridružila dva nova partnerja.",
+          "Nova različica je v prvem tednu dosegla več ljudi kot prejšnja v enem mesecu.",
+          "Podpora je na devet od desetih vprašanj odgovorila še isti dan."
+        ]
+      ],
+      [
+        "Stroški in proračun",
+        [
+          "Izdatki za programsko opremo so se z novimi licencami povečali, potni stroški pa so spet padli.",
+          "Strojno opremo smo zamenjali enkrat, podpora pa je bila vse četrtletje stabilna.",
+          "Dva strežnika sta se preselila k novemu ponudniku brez enega samega dneva izpada."
+        ]
+      ],
+      [
+        "Naslednje četrtletje",
+        [
+          "Septembrska različica je zadnja, načrtovana za letos.",
+          "Odpirata se dve delovni mesti v podpori in eno v oblikovanju.",
+          "Pisarna se seli novembra, proračun za selitev pa je dogovorjen."
+        ]
+      ],
+      [
+        "Ljudje",
+        [
+          "Na novi različici je delalo šest ljudi, dva med njimi sta letos nova.",
+          "Nadomeščanje med dopusti smo uredili aprila in je zdržalo vse poletje.",
+          "Vsi so opravili usposabljanje, ki ga zahteva nova licenca."
+        ]
+      ],
+      [
+        "Tveganja",
+        [
+          "Novembrska selitev je edini datum, ki ga nič drugega ne sme prehiteti.",
+          "En dobavitelj še ni podpisal novih pogojev, zato ga priganjamo.",
+          "Stroški gostovanja se januarja zvišajo, če pogodbe ne podaljšamo pravočasno."
+        ]
+      ]
+    ],
+    "closing": "Naslednji sestanek bo konec julija.",
+    "sheets": [
+      "Pregled",
+      "Stroški"
+    ],
+    "item": "Postavka",
+    "total": "Skupaj",
+    "periods": [
+      "jan.",
+      "feb.",
+      "mar.",
+      "apr.",
+      "maj",
+      "jun."
+    ],
+    "rows": [
+      "Programska oprema",
+      "Potovanja",
+      "Strojna oprema",
+      "Trženje",
+      "Podpora",
+      "Usposabljanje",
+      "Licence",
+      "Gostovanje",
+      "Dogodki",
+      "Pisarna",
+      "Oblak",
+      "Zaposlovanje",
+      "Pravne storitve",
+      "Zavarovanje",
+      "Pogostitve",
+      "Pošiljanje",
+      "Oglaševanje",
+      "Svetovanje",
+      "Vzdrževanje",
+      "Komunalne storitve",
+      "Oprema",
+      "Naročnine",
+      "Telefonija",
+      "Internet",
+      "Varnost",
+      "Varnostne kopije",
+      "Domene",
+      "Certifikati",
+      "Tiskanje",
+      "Pisarniški material",
+      "Poštnina",
+      "Čiščenje",
+      "Popravila",
+      "Pohištvo",
+      "Skladiščenje",
+      "Bančni stroški",
+      "Članarine",
+      "Konference",
+      "Prevajanje",
+      "Oblikovanje"
+    ],
+    "slides": [
+      [
+        "Načrt projekta",
+        [
+          "Cilji četrtletja",
+          "Proračun in stroški",
+          "Naslednji koraki"
+        ]
+      ],
+      [
+        "Časovnica",
+        [
+          "Izid junija",
+          "Pregled julija",
+          "Načrtovanje avgusta"
+        ]
+      ],
+      [
+        "Ekipa",
+        [
+          "Dva nova partnerja",
+          "Podpora v treh jezikih",
+          "Usposabljanje jeseni"
+        ]
+      ]
+    ]
+  },
+  "contract": {
+    "title": "Pogodba o storitvah",
+    "lead": "Ta pogodba je sklenjena med spodaj navedenima strankama.",
+    "clauses": [
+      "Dobavitelj za eno leto zagotavlja programsko opremo, opisano v prilogi.",
+      "Plačilo zapade v tridesetih dneh po vsakem računu.",
+      "Vsaka stranka lahko to pogodbo odpove s trimesečnim odpovednim rokom.",
+      "Spremembe te pogodbe veljajo le v pisni obliki.",
+      "Dobavitelj zagotavlja razpoložljivost storitve ob delavnikih.",
+      "Obe stranki obravnavata kot zaupno vse, kar izvesta druga o drugi.",
+      "Uporablja se avstrijsko pravo, pristojno je sodišče na Dunaju.",
+      "Dobavitelj trideset dni hrani varnostno kopijo podatkov stranke.",
+      "Na zahteve za podporo odgovorimo v enem delovnem dnevu.",
+      "Stranka določi eno osebo, ki lahko odobri spremembe.",
+      "Cene veljajo prvo leto in se vsako jesen preverijo.",
+      "Nobena stranka te pogodbe brez soglasja ne sme prenesti na tretjo osebo.",
+      "Priloga navaja zajeto programsko opremo in različico, s katero se začne.",
+      "Ta pogodba nadomešča vse prejšnje dogovore med strankama."
+    ]
+  },
+  "invoice": {
+    "number": "Račun 2026-014",
+    "issued": "Izdan 12. junija 2026",
+    "due": "Plačljivo v 30 dneh",
+    "billed_to": "Prejemnik računa",
+    "subtotal": "Vmesni seštevek",
+    "vat": "DDV 20 %",
+    "amount_due": "Za plačilo",
+    "thanks": "Hvala za sodelovanje.",
+    "quantity": "Kol.",
+    "unit_price": "Cena na enoto"
+  },
+  "contacts": {
+    "headers": [
+      "Ime",
+      "Ekipa",
+      "E-pošta",
+      "Telefon"
+    ],
+    "roles": [
+      "Oblikovanje",
+      "Podpora",
+      "Prodaja",
+      "Razvoj"
+    ]
+  },
+  "files": {
+    "text": "Četrtletno poročilo",
+    "sheet": "Proračun",
+    "slides": "Načrt projekta",
+    "word": "Pogodba",
+    "cells": "Podatki o prodaji",
+    "deck": "Ekipni izlet",
+    "paper": "Račun",
+    "rows": "Stiki",
+    "notes": "Zapiski"
+  },
+  "fillers": {
+    "meeting": "Zapisnik sestanka",
+    "letter": "Pismo najemodajalcu",
+    "travel": "Načrt potovanja",
+    "reading": "Seznam branja",
+    "household": "Gospodinjski proračun",
+    "hours": "Ure",
+    "stocktake": "Popis zalog",
+    "kickoff": "Uvodni sestanek",
+    "course": "Prosojnice tečaja",
+    "lease": "Najemna pogodba",
+    "resume": "Življenjepis",
+    "application": "Prijava",
+    "expenses": "Izdatki",
+    "inventory": "Inventar",
+    "review": "Četrtletni pregled",
+    "ticket": "Vozovnica",
+    "warranty": "Garancija",
+    "manual": "Priročnik"
+  }
+}

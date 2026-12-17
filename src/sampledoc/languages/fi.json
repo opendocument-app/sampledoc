@@ -1,0 +1,209 @@
+{
+  "language": "fi",
+  "report": {
+    "title": "Neljännesvuosiraportti",
+    "lead": "Tiimi saavutti kaikki toisen neljänneksen tavoitteet, ja uusi versio julkaistiin ajallaan.",
+    "sections": [
+      [
+        "Kohokohdat",
+        [
+          "Kulut pysyivät budjetin alla, ja projektiin liittyi kaksi uutta kumppania.",
+          "Uusi versio tavoitti ensimmäisellä viikolla enemmän ihmisiä kuin edellinen kuukaudessa.",
+          "Tuki vastasi yhdeksään kysymykseen kymmenestä samana päivänä."
+        ]
+      ],
+      [
+        "Kulut ja budjetti",
+        [
+          "Ohjelmistokulut nousivat uusien lisenssien myötä, kun taas matkakulut laskivat jälleen.",
+          "Laitteisto vaihdettiin kerran, ja tuki pysyi vakaana koko neljänneksen.",
+          "Kaksi palvelinta siirtyi uudelle palveluntarjoajalle ilman päivänkään katkosta."
+        ]
+      ],
+      [
+        "Seuraava neljännes",
+        [
+          "Syyskuun versio on tämän vuoden viimeinen suunniteltu julkaisu.",
+          "Tukeen avautuu kaksi paikkaa ja suunnitteluun yksi.",
+          "Toimisto muuttaa marraskuussa, ja sen budjetista on sovittu."
+        ]
+      ],
+      [
+        "Ihmiset",
+        [
+          "Uuden version parissa työskenteli kuusi ihmistä, heistä kaksi tänä vuonna aloittaneita.",
+          "Lomasijaisuudet sovittiin huhtikuussa, ja ne pitivät koko kesän.",
+          "Kaikki ovat käyneet uuden lisenssin vaatiman koulutuksen."
+        ]
+      ],
+      [
+        "Riskit",
+        [
+          "Marraskuun muutto on se päivä, josta mikään muu ei saa lipsua yli.",
+          "Yksi toimittaja ei ole allekirjoittanut uusia ehtoja, ja asiaa karhutaan.",
+          "Hosting-kulut nousevat tammikuussa, ellei sopimusta uusita ajoissa."
+        ]
+      ]
+    ],
+    "closing": "Seuraava kokous on heinäkuun lopussa.",
+    "sheets": [
+      "Yleiskatsaus",
+      "Kulut"
+    ],
+    "item": "Erä",
+    "total": "Yhteensä",
+    "periods": [
+      "tammi",
+      "helmi",
+      "maalis",
+      "huhti",
+      "touko",
+      "kesä"
+    ],
+    "rows": [
+      "Ohjelmistot",
+      "Matkat",
+      "Laitteisto",
+      "Markkinointi",
+      "Tuki",
+      "Koulutus",
+      "Lisenssit",
+      "Hosting",
+      "Tapahtumat",
+      "Toimisto",
+      "Pilvi",
+      "Rekrytointi",
+      "Lakiasiat",
+      "Vakuutukset",
+      "Tarjoilu",
+      "Kuljetus",
+      "Mainonta",
+      "Konsultointi",
+      "Ylläpito",
+      "Sähkö ja vesi",
+      "Laitteet",
+      "Tilaukset",
+      "Puhelut",
+      "Internet",
+      "Tietoturva",
+      "Varmuuskopiot",
+      "Verkkotunnukset",
+      "Varmenteet",
+      "Painatus",
+      "Toimistotarvikkeet",
+      "Postikulut",
+      "Siivous",
+      "Korjaukset",
+      "Kalusteet",
+      "Varastointi",
+      "Pankkikulut",
+      "Jäsenmaksut",
+      "Konferenssit",
+      "Käännökset",
+      "Suunnittelu"
+    ],
+    "slides": [
+      [
+        "Projektisuunnitelma",
+        [
+          "Neljänneksen tavoitteet",
+          "Budjetti ja kulut",
+          "Seuraavat askeleet"
+        ]
+      ],
+      [
+        "Aikataulu",
+        [
+          "Julkaisu kesäkuussa",
+          "Arviointi heinäkuussa",
+          "Suunnittelu elokuussa"
+        ]
+      ],
+      [
+        "Tiimi",
+        [
+          "Kaksi uutta kumppania",
+          "Tuki kolmella kielellä",
+          "Koulutus syksyllä"
+        ]
+      ]
+    ]
+  },
+  "contract": {
+    "title": "Palvelusopimus",
+    "lead": "Tämä sopimus tehdään alla mainittujen kahden osapuolen välillä.",
+    "clauses": [
+      "Toimittaja toimittaa liitteessä kuvatun ohjelmiston yhden vuoden ajan.",
+      "Maksu erääntyy kolmenkymmenen päivän kuluessa kustakin laskusta.",
+      "Kumpikin osapuoli voi irtisanoa tämän sopimuksen kolmen kuukauden irtisanomisajalla.",
+      "Tämän sopimuksen muutokset ovat voimassa vain kirjallisina.",
+      "Toimittaja pitää palvelun saatavilla arkipäivisin.",
+      "Molemmat osapuolet käsittelevät toisistaan saamansa tiedot luottamuksellisina.",
+      "Sopimukseen sovelletaan Itävallan lakia, ja oikeuspaikka on Wien.",
+      "Toimittaja säilyttää varmuuskopion asiakkaan tiedoista kolmenkymmenen päivän ajan.",
+      "Tukipyyntöihin vastataan yhden työpäivän kuluessa.",
+      "Asiakas nimeää yhden henkilön, joka saa hyväksyä muutokset.",
+      "Hinnat ovat voimassa ensimmäisen vuoden ja tarkistetaan joka syksy.",
+      "Kumpikaan osapuoli ei saa siirtää tätä sopimusta kolmannelle ilman suostumusta.",
+      "Liitteessä luetellaan sopimuksen kattama ohjelmisto ja versio, josta se alkaa.",
+      "Tämä sopimus korvaa kaikki osapuolten aiemmat järjestelyt."
+    ]
+  },
+  "invoice": {
+    "number": "Lasku 2026-014",
+    "issued": "Päivätty 12.6.2026",
+    "due": "Maksuaika 30 päivää",
+    "billed_to": "Laskutetaan",
+    "subtotal": "Välisumma",
+    "vat": "ALV 20 %",
+    "amount_due": "Maksettava",
+    "thanks": "Kiitos yhteistyöstä.",
+    "quantity": "Määrä",
+    "unit_price": "Yksikköhinta"
+  },
+  "contacts": {
+    "headers": [
+      "Nimi",
+      "Tiimi",
+      "Sähköposti",
+      "Puhelin"
+    ],
+    "roles": [
+      "Suunnittelu",
+      "Tuki",
+      "Myynti",
+      "Kehitys"
+    ]
+  },
+  "files": {
+    "text": "Neljännesvuosiraportti",
+    "sheet": "Budjetti",
+    "slides": "Projektisuunnitelma",
+    "word": "Sopimus",
+    "cells": "Myyntiluvut",
+    "deck": "Tiimipäivä",
+    "paper": "Lasku",
+    "rows": "Yhteystiedot",
+    "notes": "Muistiinpanot"
+  },
+  "fillers": {
+    "meeting": "Kokousmuistio",
+    "letter": "Kirje vuokranantajalle",
+    "travel": "Matkasuunnitelma",
+    "reading": "Lukulista",
+    "household": "Kotitalouden budjetti",
+    "hours": "Tunnit",
+    "stocktake": "Inventaario",
+    "kickoff": "Aloituspalaveri",
+    "course": "Kurssin diat",
+    "lease": "Vuokrasopimus",
+    "resume": "CV",
+    "application": "Hakemus",
+    "expenses": "Kulut",
+    "inventory": "Varasto",
+    "review": "Neljänneksen katsaus",
+    "ticket": "Lippu",
+    "warranty": "Takuu",
+    "manual": "Käyttöohje"
+  }
+}

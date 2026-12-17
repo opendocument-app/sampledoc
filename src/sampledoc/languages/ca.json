@@ -1,0 +1,209 @@
+{
+  "language": "ca",
+  "report": {
+    "title": "Informe trimestral",
+    "lead": "L'equip ha assolit tots els objectius del segon trimestre, i la nova versió ha sortit a temps.",
+    "sections": [
+      [
+        "Destacats",
+        [
+          "Els costos s'han mantingut per sota del pressupost, i dos socis nous s'han sumat al projecte.",
+          "La nova versió ha arribat a més gent la primera setmana que l'anterior en un mes.",
+          "El suport ha respost nou de cada deu preguntes el mateix dia."
+        ]
+      ],
+      [
+        "Costos i pressupost",
+        [
+          "La despesa en programari ha pujat amb les noves llicències, mentre que els viatges han tornat a baixar.",
+          "El maquinari s'ha substituït una vegada, i el suport s'ha mantingut estable tot el trimestre.",
+          "Dos servidors s'han traslladat al nou proveïdor sense cap dia d'aturada."
+        ]
+      ],
+      [
+        "El trimestre vinent",
+        [
+          "La versió de setembre és l'última prevista per a aquest any.",
+          "S'obren dues places al suport i una al disseny.",
+          "L'oficina es trasllada al novembre, i el pressupost per fer-ho ja està acordat."
+        ]
+      ],
+      [
+        "L'equip humà",
+        [
+          "Sis persones han treballat en la nova versió, dues de les quals són noves aquest any.",
+          "Les substitucions de vacances es van organitzar a l'abril i han funcionat tot l'estiu.",
+          "Tothom ha fet la formació que exigeix la nova llicència."
+        ]
+      ],
+      [
+        "Riscos",
+        [
+          "El trasllat de novembre és l'única data que res no pot fer endarrerir.",
+          "Un proveïdor encara no ha signat les noves condicions, i l'estem reclamant.",
+          "Els costos d'allotjament pugen al gener si el contracte no es renova abans."
+        ]
+      ]
+    ],
+    "closing": "La propera reunió és a finals de juliol.",
+    "sheets": [
+      "Resum",
+      "Costos"
+    ],
+    "item": "Partida",
+    "total": "Total",
+    "periods": [
+      "gen.",
+      "febr.",
+      "març",
+      "abr.",
+      "maig",
+      "juny"
+    ],
+    "rows": [
+      "Programari",
+      "Viatges",
+      "Maquinari",
+      "Màrqueting",
+      "Suport",
+      "Formació",
+      "Llicències",
+      "Allotjament",
+      "Esdeveniments",
+      "Oficina",
+      "Núvol",
+      "Contractació",
+      "Assessoria jurídica",
+      "Assegurances",
+      "Càtering",
+      "Enviaments",
+      "Publicitat",
+      "Consultoria",
+      "Manteniment",
+      "Subministraments",
+      "Equipament",
+      "Subscripcions",
+      "Telefonia",
+      "Internet",
+      "Seguretat",
+      "Còpies de seguretat",
+      "Dominis",
+      "Certificats",
+      "Impressió",
+      "Papereria",
+      "Correus",
+      "Neteja",
+      "Reparacions",
+      "Mobiliari",
+      "Emmagatzematge",
+      "Comissions bancàries",
+      "Quotes de soci",
+      "Congressos",
+      "Traducció",
+      "Disseny"
+    ],
+    "slides": [
+      [
+        "Pla del projecte",
+        [
+          "Objectius del trimestre",
+          "Pressupost i costos",
+          "Propers passos"
+        ]
+      ],
+      [
+        "Calendari",
+        [
+          "Llançament al juny",
+          "Revisió al juliol",
+          "Planificació a l'agost"
+        ]
+      ],
+      [
+        "Equip",
+        [
+          "Dos socis nous",
+          "Suport en tres idiomes",
+          "Formació a la tardor"
+        ]
+      ]
+    ]
+  },
+  "contract": {
+    "title": "Contracte de serveis",
+    "lead": "Aquest contracte se subscriu entre les dues parts que s'indiquen a continuació.",
+    "clauses": [
+      "El proveïdor subministra durant un any el programari descrit a l'annex.",
+      "El pagament s'ha de fer en un termini de trenta dies des de cada factura.",
+      "Qualsevol de les parts pot rescindir aquest contracte amb un preavís de tres mesos.",
+      "Els canvis en aquest contracte només són vàlids per escrit.",
+      "El proveïdor manté el servei disponible els dies laborables.",
+      "Totes dues parts tracten com a confidencial el que saben l'una de l'altra.",
+      "S'aplica el dret austríac, i és competent el tribunal de Viena.",
+      "El proveïdor conserva una còpia de seguretat de les dades del client durant trenta dies.",
+      "Les sol·licituds de suport es responen en un dia laborable.",
+      "El client designa una persona que pot aprovar els canvis.",
+      "Els preus es mantenen el primer any i es revisen cada tardor.",
+      "Cap de les parts no pot cedir aquest contracte a un tercer sense consentiment.",
+      "L'annex enumera el programari cobert i la versió amb què comença.",
+      "Aquest contracte substitueix qualsevol acord anterior entre les parts."
+    ]
+  },
+  "invoice": {
+    "number": "Factura 2026-014",
+    "issued": "Emesa el 12 de juny de 2026",
+    "due": "Venciment a 30 dies",
+    "billed_to": "Facturat a",
+    "subtotal": "Subtotal",
+    "vat": "IVA 20%",
+    "amount_due": "Import a pagar",
+    "thanks": "Gràcies per la vostra confiança.",
+    "quantity": "Quant.",
+    "unit_price": "Preu unitari"
+  },
+  "contacts": {
+    "headers": [
+      "Nom",
+      "Equip",
+      "Correu",
+      "Telèfon"
+    ],
+    "roles": [
+      "Disseny",
+      "Suport",
+      "Vendes",
+      "Enginyeria"
+    ]
+  },
+  "files": {
+    "text": "Informe trimestral",
+    "sheet": "Pressupost",
+    "slides": "Pla del projecte",
+    "word": "Contracte",
+    "cells": "Xifres de vendes",
+    "deck": "Jornada d'equip",
+    "paper": "Factura",
+    "rows": "Contactes",
+    "notes": "Notes"
+  },
+  "fillers": {
+    "meeting": "Notes de la reunió",
+    "letter": "Carta al propietari",
+    "travel": "Pla de viatge",
+    "reading": "Llista de lectures",
+    "household": "Pressupost domèstic",
+    "hours": "Hores",
+    "stocktake": "Recompte d'estoc",
+    "kickoff": "Reunió d'inici",
+    "course": "Diapositives del curs",
+    "lease": "Contracte de lloguer",
+    "resume": "Currículum",
+    "application": "Sol·licitud",
+    "expenses": "Despeses",
+    "inventory": "Inventari",
+    "review": "Revisió trimestral",
+    "ticket": "Bitllet",
+    "warranty": "Garantia",
+    "manual": "Manual"
+  }
+}

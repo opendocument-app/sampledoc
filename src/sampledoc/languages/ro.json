@@ -1,0 +1,209 @@
+{
+  "language": "ro",
+  "report": {
+    "title": "Raport trimestrial",
+    "lead": "Echipa a atins toate obiectivele trimestrului al doilea, iar noua versiune a apărut la timp.",
+    "sections": [
+      [
+        "Pe scurt",
+        [
+          "Costurile au rămas sub buget, iar doi parteneri noi s-au alăturat proiectului.",
+          "Noua versiune a ajuns în prima săptămână la mai mulți oameni decât cea anterioară într-o lună.",
+          "Echipa de asistență a răspuns în aceeași zi la nouă întrebări din zece."
+        ]
+      ],
+      [
+        "Costuri și buget",
+        [
+          "Cheltuielile cu software-ul au crescut odată cu noile licențe, iar cele de călătorie au scăzut din nou.",
+          "Echipamentele au fost înlocuite o dată, iar asistența a rămas constantă tot trimestrul.",
+          "Două servere au trecut la noul furnizor fără nicio zi de întrerupere."
+        ]
+      ],
+      [
+        "Trimestrul următor",
+        [
+          "Versiunea din septembrie este ultima planificată anul acesta.",
+          "Se deschid două posturi la asistență și unul la design.",
+          "Biroul se mută în noiembrie, iar bugetul pentru mutare este stabilit."
+        ]
+      ],
+      [
+        "Oamenii",
+        [
+          "Șase oameni au lucrat la noua versiune, doi dintre ei veniți anul acesta.",
+          "Înlocuirile din concedii au fost stabilite în aprilie și au funcționat toată vara.",
+          "Toată lumea a urmat instruirea cerută de noua licență."
+        ]
+      ],
+      [
+        "Riscuri",
+        [
+          "Mutarea din noiembrie este singura dată peste care nu poate trece nimic altceva.",
+          "Un furnizor nu a semnat încă noile condiții și este urmărit.",
+          "Costurile de găzduire cresc în ianuarie, dacă contractul nu este reînnoit din timp."
+        ]
+      ]
+    ],
+    "closing": "Următoarea ședință are loc la sfârșitul lui iulie.",
+    "sheets": [
+      "Prezentare generală",
+      "Costuri"
+    ],
+    "item": "Poziție",
+    "total": "Total",
+    "periods": [
+      "ian.",
+      "feb.",
+      "mar.",
+      "apr.",
+      "mai",
+      "iun."
+    ],
+    "rows": [
+      "Software",
+      "Călătorii",
+      "Hardware",
+      "Marketing",
+      "Asistență",
+      "Instruire",
+      "Licențe",
+      "Găzduire",
+      "Evenimente",
+      "Birou",
+      "Cloud",
+      "Recrutare",
+      "Juridic",
+      "Asigurări",
+      "Catering",
+      "Transport",
+      "Publicitate",
+      "Consultanță",
+      "Mentenanță",
+      "Utilități",
+      "Echipamente",
+      "Abonamente",
+      "Telefonie",
+      "Internet",
+      "Securitate",
+      "Copii de rezervă",
+      "Domenii",
+      "Certificate",
+      "Tipărire",
+      "Papetărie",
+      "Poștă",
+      "Curățenie",
+      "Reparații",
+      "Mobilier",
+      "Depozitare",
+      "Comisioane bancare",
+      "Cotizații",
+      "Conferințe",
+      "Traduceri",
+      "Design"
+    ],
+    "slides": [
+      [
+        "Planul proiectului",
+        [
+          "Obiectivele trimestrului",
+          "Buget și costuri",
+          "Pașii următori"
+        ]
+      ],
+      [
+        "Calendar",
+        [
+          "Lansare în iunie",
+          "Evaluare în iulie",
+          "Planificare în august"
+        ]
+      ],
+      [
+        "Echipa",
+        [
+          "Doi parteneri noi",
+          "Asistență în trei limbi",
+          "Instruire în toamnă"
+        ]
+      ]
+    ]
+  },
+  "contract": {
+    "title": "Contract de prestări servicii",
+    "lead": "Acest contract se încheie între cele două părți numite mai jos.",
+    "clauses": [
+      "Furnizorul pune la dispoziție, timp de un an, software-ul descris în anexă.",
+      "Plata este datorată în termen de treizeci de zile de la fiecare factură.",
+      "Oricare parte poate rezilia acest contract cu un preaviz de trei luni.",
+      "Modificările acestui contract sunt valabile numai în scris.",
+      "Furnizorul menține serviciul disponibil în zilele lucrătoare.",
+      "Ambele părți tratează drept confidențial ceea ce află una despre cealaltă.",
+      "Se aplică legea austriacă, iar instanța competentă este cea din Viena.",
+      "Furnizorul păstrează timp de treizeci de zile o copie de rezervă a datelor clientului.",
+      "Solicitările de asistență primesc răspuns într-o zi lucrătoare.",
+      "Clientul desemnează o persoană care poate aproba modificările.",
+      "Prețurile rămân valabile în primul an și sunt revizuite în fiecare toamnă.",
+      "Niciuna dintre părți nu poate transfera acest contract unui terț fără acord.",
+      "Anexa enumeră software-ul acoperit și versiunea de la care începe.",
+      "Acest contract înlocuiește orice înțelegere anterioară dintre părți."
+    ]
+  },
+  "invoice": {
+    "number": "Factura 2026-014",
+    "issued": "Emisă la 12 iunie 2026",
+    "due": "Scadentă în 30 de zile",
+    "billed_to": "Facturat către",
+    "subtotal": "Subtotal",
+    "vat": "TVA 20%",
+    "amount_due": "De plată",
+    "thanks": "Vă mulțumim pentru colaborare.",
+    "quantity": "Cant.",
+    "unit_price": "Preț unitar"
+  },
+  "contacts": {
+    "headers": [
+      "Nume",
+      "Echipă",
+      "E-mail",
+      "Telefon"
+    ],
+    "roles": [
+      "Design",
+      "Asistență",
+      "Vânzări",
+      "Dezvoltare"
+    ]
+  },
+  "files": {
+    "text": "Raport trimestrial",
+    "sheet": "Buget",
+    "slides": "Planul proiectului",
+    "word": "Contract",
+    "cells": "Cifre de vânzări",
+    "deck": "Ieșire cu echipa",
+    "paper": "Factură",
+    "rows": "Contacte",
+    "notes": "Notițe"
+  },
+  "fillers": {
+    "meeting": "Note de ședință",
+    "letter": "Scrisoare către proprietar",
+    "travel": "Plan de călătorie",
+    "reading": "Listă de lecturi",
+    "household": "Bugetul casei",
+    "hours": "Ore lucrate",
+    "stocktake": "Inventariere",
+    "kickoff": "Ședință de început",
+    "course": "Slide-uri de curs",
+    "lease": "Contract de închiriere",
+    "resume": "CV",
+    "application": "Candidatură",
+    "expenses": "Cheltuieli",
+    "inventory": "Inventar",
+    "review": "Bilanț trimestrial",
+    "ticket": "Bilet",
+    "warranty": "Garanție",
+    "manual": "Manual"
+  }
+}
