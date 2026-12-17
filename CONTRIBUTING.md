@@ -51,7 +51,7 @@ Every sample is pinned in `tests/golden.json` (a hash of its bytes, or for a
 zip of every entry's metadata and uncompressed contents - see
 `tests/fingerprint.py`). Apps take screenshots of these files, so any change to
 them should be on purpose. When it is, regenerate the fingerprints and mention
-the change in `CHANGELOG.md`:
+the change in a file in [`changelog.d`](changelog.d/README.md):
 
 ```sh
 uv run python tests/fingerprint.py
@@ -62,7 +62,8 @@ LibreOffice): `scripts/render-readme-images.sh`.
 
 ## Releasing
 
-1. Bump `__version__` in `src/sampledoc/__init__.py` and move the
-   `Unreleased` section of `CHANGELOG.md` under the new version.
+1. Bump `__version__` in `src/sampledoc/__init__.py`, run
+   `scripts/changelog.py cut <version>`, and add the compare link at the foot
+   of `CHANGELOG.md`.
 2. Commit, tag `vX.Y.Z`, push the tag, and publish a GitHub release for it.
    The `release` workflow builds and uploads to PyPI via trusted publishing.

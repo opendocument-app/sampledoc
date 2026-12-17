@@ -5,7 +5,8 @@ All notable changes to this project are documented here. The format follows
 [Semantic Versioning](https://semver.org/). Any change to the bytes of a
 generated sample is listed, because it changes every screenshot taken of it.
 
-## [Unreleased]
+Entries are written in [`changelog.d`](changelog.d/README.md), one file per pull
+request, and `scripts/changelog.py cut <version>` writes them here.
 
 ## [0.2.0] - 2026-12-06
 
@@ -40,6 +41,5 @@ OpenDocument.droid and OpenDocument.ios.
 - `screenshot-names.json` now always nests languages under `"languages"` (the
   Android layout). The iOS script wrote them at the top level.
 
-[Unreleased]: https://github.com/opendocument-app/sampledoc/compare/v0.2.0...HEAD
 [0.2.0]: https://github.com/opendocument-app/sampledoc/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/opendocument-app/sampledoc/releases/tag/v0.1.0
