@@ -124,7 +124,8 @@ distributions) ship zlib-ng, which compresses the same contents differently.
 
 The test suite pins a fingerprint of every file, so a change to the output is
 always a deliberate one - and is called out in the
-[changelog](CHANGELOG.md), since it changes every screenshot taken of it.
+[release notes](https://github.com/opendocument-app/sampledoc/releases), since
+it changes every screenshot taken of it.
 
 If you need stable output across upgrades, pin the version.
 

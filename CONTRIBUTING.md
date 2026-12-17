@@ -50,8 +50,8 @@ shoulder, not copy that has to sell anything. No real people or companies.
 Every sample is pinned in `tests/golden.json` (a hash of its bytes, or for a
 zip of every entry's metadata and uncompressed contents - see
 `tests/fingerprint.py`). Apps take screenshots of these files, so any change to
-them should be on purpose. When it is, regenerate the fingerprints and mention
-the change in `CHANGELOG.md`:
+them should be on purpose. When it is, regenerate the fingerprints and say so
+in the pull request, so the release notes can mention it:
 
 ```sh
 uv run python tests/fingerprint.py
@@ -62,7 +62,7 @@ LibreOffice): `scripts/render-readme-images.sh`.
 
 ## Releasing
 
-1. Bump `__version__` in `src/sampledoc/__init__.py` and move the
-   `Unreleased` section of `CHANGELOG.md` under the new version.
-2. Commit, tag `vX.Y.Z`, push the tag, and publish a GitHub release for it.
+1. Bump `__version__` in `src/sampledoc/__init__.py`.
+2. Commit, tag `vX.Y.Z`, push the tag, and publish a GitHub release for it,
+   with notes that list every change to the output.
    The `release` workflow builds and uploads to PyPI via trusted publishing.
