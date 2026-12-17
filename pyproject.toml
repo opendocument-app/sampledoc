@@ -34,7 +34,7 @@ classifiers = [
 Homepage = "https://opendocument.app/"
 Source = "https://github.com/opendocument-app/sampledoc"
 Issues = "https://github.com/opendocument-app/sampledoc/issues"
-Changelog = "https://github.com/opendocument-app/sampledoc/blob/main/CHANGELOG.md"
+Changelog = "https://github.com/opendocument-app/sampledoc/releases"
 
 [project.scripts]
 sampledoc = "sampledoc.cli:main"
@@ -46,7 +46,7 @@ dev = ["pytest>=8", "ruff>=0.6"]
 path = "src/sampledoc/__init__.py"
 
 [tool.hatch.build.targets.sdist]
-include = ["src", "tests", "README.md", "CHANGELOG.md", "LICENSE"]
+include = ["src", "tests", "README.md", "LICENSE"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
